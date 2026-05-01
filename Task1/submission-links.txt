@@ -1,0 +1,10 @@
+Task 1: Advanced CLI Contact Management System
+
+GitHub Repository: https://github.com/theprimezebii/hk-internship-projects
+Task 1 Source Code: https://github.com/theprimezebii/hk-internship-projects/tree/main/Task1/contact_manager
+Demo Video: https://drive.google.com/file/d/1578Pq_jMUMU0BPJ-GgNKCW9rMRqoh62x/view?usp=drive_link
+ZIP File: https://drive.google.com/file/d/1s-hB04F2wrMghb_0duhF8frJQcg_jp0u/view?usp=drive_link
+
+Submitted by: Zohaib Madni
+Role: Python Developer
+Shift: Shift 2 (Thursday to Saturday)
