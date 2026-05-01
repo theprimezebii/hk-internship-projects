@@ -1,0 +1,57 @@
+[
+  {
+    "id": "a1b2c3d4",
+    "full_name": "Ahmed Khan",
+    "phone": "+923001234567",
+    "email": "ahmed.khan@example.com",
+    "city": "Karachi",
+    "company": "Tech Solutions Ltd",
+    "is_favorite": true,
+    "created_at": "2024-01-15T10:30:00",
+    "updated_at": "2024-01-15T10:30:00"
+  },
+  {
+    "id": "e5f6g7h8",
+    "full_name": "Fatima Ali",
+    "phone": "+923331234567",
+    "email": "fatima.ali@example.com",
+    "city": "Lahore",
+    "company": "Digital Innovations",
+    "is_favorite": false,
+    "created_at": "2024-01-16T14:20:00",
+    "updated_at": "2024-01-16T14:20:00"
+  },
+  {
+    "id": "i9j0k1l2",
+    "full_name": "Usman Ahmed",
+    "phone": "+923451234567",
+    "email": "usman.ahmed@example.com",
+    "city": "Islamabad",
+    "company": "Tech Solutions Ltd",
+    "is_favorite": false,
+    "created_at": "2024-01-17T09:15:00",
+    "updated_at": "2024-01-17T09:15:00"
+  },
+  {
+    "id": "m3n4o5p6",
+    "full_name": "Ayesha Malik",
+    "phone": "0312-3456789",
+    "email": "ayesha.malik@example.com",
+    "city": "Karachi",
+    "company": "Creative Studio",
+    "is_favorite": true,
+    "created_at": "2024-01-18T16:45:00",
+    "updated_at": "2024-01-18T16:45:00"
+  },
+  {
+    "id": "q7r8s9t0",
+    "full_name": "Bilal Hassan",
+    "phone": "03005551234",
+    "email": "bilal.hassan@example.com",
+    "city": "Lahore",
+    "company": "Digital Innovations",
+    "is_favorite": false,
+    "created_at": "2024-01-19T11:00:00",
+    "updated_at": "2024-01-19T11:00:00"
+  }
+]
